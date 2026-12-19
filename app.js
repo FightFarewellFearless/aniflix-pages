@@ -236,10 +236,10 @@
       return res.json();
     });
 
-    var windowsReq = fetch('https://api.github.com/repos/FightFarewellFearless/Aniflix-Windows/releases?per_page=1', {
+    var windowsReq = fetch('https://api.github.com/repos/FightFarewellFearless/AniFlix-Windows/releases/latest', {
       headers: { Accept: 'application/vnd.github+json' }
     }).then(function (res) {
-      if (res.status === 404) return [];
+      if (res.status === 404) return null;
       if (!res.ok) throw new Error('HTTP ' + res.status);
       return res.json();
     });
@@ -247,7 +247,7 @@
     Promise.all([androidReq, windowsReq])
       .then(function (results) {
         var androidRel = results[0];
-        var windowsList = Array.isArray(results[1]) ? results[1] : [];
+        var winRel = results[1];
 
         if (androidRel && androidRel.tag_name) {
           var androidDate = formatShortDate(androidRel.published_at);
@@ -261,8 +261,7 @@
           renderLedgerEntry(androidVal, 'Belum ada rilis', 'Cek halaman repo', false);
         }
 
-        if (windowsList.length > 0 && windowsList[0].tag_name) {
-          var winRel = windowsList[0];
+        if (winRel && winRel.tag_name) {
           var winDate = formatShortDate(winRel.published_at);
           renderLedgerEntry(
             windowsVal,
@@ -272,7 +271,7 @@
           );
           setSyncState('ok', 'Status rilis Android dan Windows berhasil diperbarui dari GitHub.');
         } else {
-          renderLedgerEntry(windowsVal, 'Belum ada rilis', 'Rilis GitHub segera hadir', true);
+          renderLedgerEntry(windowsVal, 'Belum ada rilis', 'Cek halaman repo', true);
           setSyncState('ok', 'Terhubung ke GitHub. Belum ada rilis Windows yang terbit.');
         }
       })

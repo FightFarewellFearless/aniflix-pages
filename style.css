@@ -430,6 +430,7 @@ button:disabled,
 
 .hero-meta a,
 .text-link,
+.inline-link,
 .faq-body a {
   color: var(--primary);
   font-weight: 600;
@@ -439,6 +440,7 @@ button:disabled,
 
 .hero-meta a:hover,
 .text-link:hover,
+.inline-link:hover,
 .faq-body a:hover {
   color: var(--tertiary);
 }
