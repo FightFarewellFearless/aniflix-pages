@@ -226,6 +226,20 @@
   var changelogStatus = document.getElementById('changelogStatus');
   var changelogList = document.getElementById('changelogList');
   var changelogMoreBtn = document.getElementById('changelogMoreBtn');
+  var changelogSearchInput = document.getElementById('changelogSearchInput');
+
+  var windowsPortableBtn = document.getElementById('windowsPortableBtn');
+  var windowsChecksumBtn = document.getElementById('windowsChecksumBtn');
+  var windowsVerifyCmd = document.getElementById('windowsVerifyCmd');
+
+  var parsedInitial = changelogList ? parseInt(changelogList.getAttribute('data-initial-visible'), 10) : NaN;
+  var parsedExpanded = changelogList ? parseInt(changelogList.getAttribute('data-expanded-visible'), 10) : NaN;
+  if (isFinite(parsedInitial) && parsedInitial > 0) {
+    INITIAL_VISIBLE = parsedInitial;
+  }
+  if (isFinite(parsedExpanded) && parsedExpanded >= INITIAL_VISIBLE) {
+    EXPANDED_VISIBLE = parsedExpanded;
+  }
 
   var MONTH_MAP = {
     januari: 0, jan: 0,
@@ -247,6 +261,7 @@
     androidRel: null,
     winReleases: null,
     activePlatform: 'android',
+    searchQuery: '',
     expanded: { android: false, windows: false },
     data: { android: null, windows: null },
     status: { android: 'loading', windows: 'loading' },
@@ -709,6 +724,7 @@
     var dateText = latest.dateFormatted;
     var setupAsset = findAsset(latest.assets, /setup\.exe$/i);
     var zipAsset = findAsset(latest.assets, /portable\.zip$/i);
+    var checksumAsset = findAsset(latest.assets, /SHA256SUMS\.txt$/i);
 
     setText(heroWindowsVersion, tag);
     setText(heroWindowsBtnLabel, 'Unduh Windows ' + tag);
@@ -735,6 +751,9 @@
       if (isSafeUrl(setupAsset.browser_download_url)) {
         setHref(platformWindowsSetupBtn, setupAsset.browser_download_url);
       }
+      if (windowsVerifyCmd) {
+        windowsVerifyCmd.textContent = 'Get-FileHash .\\' + setupAsset.name + ' -Algorithm SHA256';
+      }
     } else {
       setHref(platformWindowsSetupBtn, latest.url);
     }
@@ -746,6 +765,17 @@
         setText(faqWindowsZipSize, zipSize);
       }
       setText(faqWindowsZipName, zipAsset.name);
+      if (isSafeUrl(zipAsset.browser_download_url)) {
+        setHref(windowsPortableBtn, zipAsset.browser_download_url);
+      }
+    } else {
+      setHref(windowsPortableBtn, latest.url);
+    }
+
+    if (checksumAsset && isSafeUrl(checksumAsset.browser_download_url)) {
+      setHref(windowsChecksumBtn, checksumAsset.browser_download_url);
+    } else {
+      setHref(windowsChecksumBtn, latest.url);
     }
 
     setHref(faqWindowsReleaseLink, latest.url);
@@ -876,9 +906,36 @@
       return;
     }
 
+    var query = (syncState.searchQuery || '').trim().toLowerCase();
+    var filteredEntries = query
+      ? entries.filter(function (entry) {
+          var haystack = (
+            (entry.version || '') + ' ' +
+            (entry.dateFormatted || '') + ' ' +
+            (entry.body || '')
+          ).toLowerCase();
+          return haystack.indexOf(query) !== -1;
+        })
+      : entries;
+
+    if (filteredEntries.length === 0) {
+      renderChangelogStatus(
+        'ok',
+        'Tidak ada catatan pembaruan yang cocok dengan "' + syncState.searchQuery.trim() + '".',
+        false
+      );
+      changelogList.textContent = '';
+      var noMatchItem = document.createElement('li');
+      noMatchItem.className = 'changelog-empty';
+      noMatchItem.textContent = 'Tidak ada entri yang cocok. Coba kata kunci lain seperti Film, Komik, Novel, atau nomor versi.';
+      changelogList.appendChild(noMatchItem);
+      if (changelogMoreBtn) changelogMoreBtn.hidden = true;
+      return;
+    }
+
     var isExpanded = Boolean(syncState.expanded[platform]);
-    var maxItems = Math.min(entries.length, isExpanded ? EXPANDED_VISIBLE : INITIAL_VISIBLE);
-    var visibleEntries = entries.slice(0, maxItems);
+    var maxItems = Math.min(filteredEntries.length, isExpanded ? EXPANDED_VISIBLE : INITIAL_VISIBLE);
+    var visibleEntries = filteredEntries.slice(0, maxItems);
 
     if (status === 'error') {
       renderChangelogStatus(
@@ -890,11 +947,10 @@
       renderChangelogStatus('loading', 'Memperbarui catatan pembaruan ' + label + '...', false);
     } else {
       var sourceName = platform === 'windows' ? 'GitHub Releases' : 'CHANGELOG.md';
-      renderChangelogStatus(
-        'ok',
-        'Menampilkan ' + visibleEntries.length + ' dari ' + entries.length + ' catatan terbaru (' + sourceName + ').',
-        false
-      );
+      var countText = query
+        ? 'Menampilkan ' + visibleEntries.length + ' dari ' + filteredEntries.length + ' hasil pencarian (' + sourceName + ').'
+        : 'Menampilkan ' + visibleEntries.length + ' dari ' + filteredEntries.length + ' catatan terbaru (' + sourceName + ').';
+      renderChangelogStatus('ok', countText, false);
     }
 
     changelogList.textContent = '';
@@ -935,8 +991,8 @@
     }
 
     if (changelogMoreBtn) {
-      var totalCap = Math.min(entries.length, EXPANDED_VISIBLE);
-      if (entries.length > INITIAL_VISIBLE) {
+      var totalCap = Math.min(filteredEntries.length, EXPANDED_VISIBLE);
+      if (filteredEntries.length > INITIAL_VISIBLE) {
         changelogMoreBtn.hidden = false;
         changelogMoreBtn.textContent = isExpanded
           ? 'Tampilkan lebih sedikit'
@@ -997,6 +1053,31 @@
       syncState.expanded[platform] = !syncState.expanded[platform];
       renderActiveChangelog();
     });
+  }
+
+  if (changelogSearchInput) {
+    changelogSearchInput.addEventListener('input', function () {
+      syncState.searchQuery = changelogSearchInput.value || '';
+      syncState.expanded[syncState.activePlatform] = false;
+      renderActiveChangelog();
+    });
+  }
+
+  if (changelogTabs.length > 0 && window.location && window.location.search) {
+    try {
+      var params = new URLSearchParams(window.location.search);
+      var requestedPlatform = (params.get('platform') || '').toLowerCase();
+      if (requestedPlatform === 'windows' || requestedPlatform === 'android') {
+        var matchingTab = changelogTabs.find(function (tab) {
+          return tab.getAttribute('data-changelog-platform') === requestedPlatform;
+        });
+        if (matchingTab) {
+          activateChangelogTab(matchingTab, false);
+        }
+      }
+    } catch (e) {
+      // Ignore query string parsing errors in older browsers.
+    }
   }
 
   function fetchJson(url) {
@@ -1171,5 +1252,18 @@
     refreshBtn.addEventListener('click', syncAllData);
   }
 
-  syncAllData();
+  var hasLiveTargets = Boolean(
+    refreshBtn ||
+    syncBox ||
+    changelogList ||
+    heroAndroidVersion ||
+    heroWindowsVersion ||
+    platformAndroidVersion ||
+    platformWindowsVersion ||
+    faqWindowsSetupName
+  );
+
+  if (hasLiveTargets) {
+    syncAllData();
+  }
 })();

@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Panduan &amp; FAQ AniFlix: DNS, Backup, Unduhan &amp; DMCA</title>
+  <meta name="description"
+    content="Panduan lengkap penggunaan dan pemecahan masalah AniFlix: perbaikan gagal terhubung (DNS), backup/restore lintas platform .aniflix.txt, lokasi unduhan, FAQ, dan DMCA.">
+  <meta name="author" content="FightFarewellFearless (Pirles)">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#141414" id="themeColorMeta">
+
+  <link rel="canonical" href="https://fightfarewellfearless.github.io/aniflix-pages/panduan/">
+  <link rel="alternate" hreflang="id" href="https://fightfarewellfearless.github.io/aniflix-pages/panduan/">
+  <link rel="alternate" hreflang="x-default" href="https://fightfarewellfearless.github.io/aniflix-pages/panduan/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:site_name" content="AniFlix">
+  <meta property="og:url" content="https://fightfarewellfearless.github.io/aniflix-pages/panduan/">
+  <meta property="og:title" content="Panduan &amp; FAQ AniFlix: DNS, Backup, Unduhan &amp; DMCA">
+  <meta property="og:description"
+    content="Cara memperbaiki masalah koneksi DNS, backup/restore .aniflix.txt antara Android dan Windows, lokasi file unduhan, FAQ, dan catatan hukum.">
+  <meta property="og:image" content="https://fightfarewellfearless.github.io/aniflix-pages/logo.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:image:alt" content="Logo AniFlix dengan monogram AF berwarna amber di atas latar abu-abu gelap">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:url" content="https://fightfarewellfearless.github.io/aniflix-pages/panduan/">
+  <meta name="twitter:title" content="Panduan &amp; FAQ AniFlix: DNS, Backup, Unduhan &amp; DMCA">
+  <meta name="twitter:description"
+    content="Panduan DNS, backup/restore .aniflix.txt, lokasi unduhan, FAQ, dan catatan hukum AniFlix.">
+  <meta name="twitter:image" content="https://fightfarewellfearless.github.io/aniflix-pages/logo.png">
+  <meta name="twitter:image:alt" content="Logo AniFlix">
+
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="192x192" href="../android-chrome-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+  <link rel="manifest" href="../site.webmanifest">
+
+  <link rel="dns-prefetch" href="https://api.github.com">
+  <link rel="dns-prefetch" href="https://raw.githubusercontent.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Set theme before first paint to avoid a flash of the wrong palette. -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('aniflix-theme');
+        var theme = saved === 'light' || saved === 'dark'
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        document.documentElement.setAttribute('data-theme', theme);
+        var meta = document.getElementById('themeColorMeta');
+        if (meta) {
+          meta.setAttribute('content', theme === 'light' ? '#FFFBFF' : '#141414');
+        }
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="../style.css">
+  <script src="../app.js" defer></script>
+
+  <script type="application/ld+json" id="structuredDataJsonLd">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://fightfarewellfearless.github.io/aniflix-pages/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Panduan & FAQ",
+            "item": "https://fightfarewellfearless.github.io/aniflix-pages/panduan/"
+          }
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://fightfarewellfearless.github.io/aniflix-pages/panduan/#webpage",
+        "url": "https://fightfarewellfearless.github.io/aniflix-pages/panduan/",
+        "name": "Panduan & FAQ AniFlix: DNS, Backup, Unduhan & DMCA",
+        "description": "Panduan lengkap penggunaan dan pemecahan masalah AniFlix: perbaikan gagal terhubung (DNS), backup/restore lintas platform .aniflix.txt, lokasi unduhan, FAQ, dan DMCA.",
+        "inLanguage": "id",
+        "dateModified": "2026-12-25"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://fightfarewellfearless.github.io/aniflix-pages/panduan/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Apakah AniFlix gratis dan bebas iklan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ya. Kedua repositori bersifat non-komersial di bawah lisensi MIT, tanpa langganan, tanpa pelacakan data pengguna, dan tanpa iklan yang disisipkan dari dalam aplikasi."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kenapa aplikasi gagal terhubung ke server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ubah pengaturan DNS perangkat ke 8.8.8.8 atau 1.1.1.1 lalu coba muat ulang. Jika kendala masih muncul, periksa pembaruan OTA atau laporkan di server Discord AniFlix."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Di mana video yang sudah diunduh disimpan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Di Android, video tersimpan pada direktori Penyimpanan Internal/Download/. Di Windows, lokasi bawaan mengarah ke folder Downloads pengguna (C:\\Users\\<NamaPengguna>\\Downloads) atau folder khusus yang dipilih di menu Pengaturan."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Apakah riwayat bisa dipindahkan antara Android dan Windows?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bisa. Ekspor file cadangan .aniflix.txt dari satu perangkat lalu pulihkan di perangkat lain. Proses restore menggabungkan riwayat tonton, riwayat baca, daftar Tonton Nanti, dan riwayat pencarian berdasarkan data terbaru tanpa menimpa data lama."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Pilih installer setup.exe atau portable.zip untuk Windows?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Gunakan installer setup.exe untuk instalasi biasa di Windows 10/11 64-bit. Jika ingin tanpa instalasi, unduh arsip portable.zip, ekstrak seluruh isi arsip ke satu folder, lalu jalankan aniflix.exe. Berkas SHA256SUMS.txt tersedia di halaman rilis terbaru untuk verifikasi integritas file."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#konten-utama">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../" aria-label="AniFlix, beranda">
+        <img src="../favicon-32x32.png" alt="" width="28" height="28" class="brand-mark">
+        <span class="brand-name">AniFlix</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navigasi utama">
+        <a href="../">Beranda</a>
+        <a href="../android/">Android</a>
+        <a href="../windows/">Windows</a>
+        <a href="../changelog/">Changelog</a>
+        <a href="./" aria-current="page">Panduan</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Ganti ke mode terang" aria-pressed="false">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3M4.93 19.07l2.12-2.12M16.95 7.05l2.12-2.12"></path>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"></path>
+          </svg>
+          <span class="theme-label" id="themeLabel">Terang</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Buka menu navigasi">
+          <svg class="icon icon-menu" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18"></path>
+          </svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"></path>
+          </svg>
+          <span>Menu</span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Navigasi seluler" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="../">Beranda</a>
+        <a href="../android/">Android</a>
+        <a href="../windows/">Windows</a>
+        <a href="../changelog/">Changelog</a>
+        <a href="./" aria-current="page">Panduan</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="konten-utama">
+    <nav class="breadcrumb container" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../">Beranda</a></li>
+        <li aria-current="page">Panduan &amp; FAQ</li>
+      </ol>
+    </nav>
+
+    <section class="subpage-hero">
+      <div class="container">
+        <h1>Panduan Penggunaan, Pemecahan Masalah &amp; FAQ AniFlix</h1>
+        <p class="hero-lead">
+          Rujukan singkat untuk kendala koneksi DNS, sinkronisasi <em>backup</em> antar perangkat dengan <span class="mono">.aniflix.txt</span>, lokasi folder unduhan, serta catatan hukum dan DMCA.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-bordered" id="troubleshooting">
+      <div class="container">
+        <div class="section-head">
+          <h2>Panduan praktis</h2>
+          <p>Tiga topik yang paling sering ditanyakan pengguna Android dan Windows.</p>
+        </div>
+
+        <ul class="feature-rows">
+          <li class="feature-row" id="dns">
+            <div class="feature-row-name">
+              <h3>Mengatasi gagal terhubung ke server</h3>
+              <span class="platform-chip">Android &amp; Windows</span>
+            </div>
+            <p class="feature-row-desc">
+              Ubah pengaturan DNS perangkat atau router ke <span class="mono">1.1.1.1</span> (Cloudflare) atau <span class="mono">8.8.8.8</span> (Google) lalu muat ulang halaman di aplikasi. Jika sumber tertentu tetap bermasalah setelah DNS diubah, periksa pembaruan terbaru di halaman <a href="../changelog/" class="inline-link">Changelog</a> atau laporkan melalui <a href="https://discord.gg/sbTwxHb9NM" class="inline-link" target="_blank" rel="noopener noreferrer">server Discord AniFlix</a>.
+            </p>
+          </li>
+
+          <li class="feature-row" id="backup">
+            <div class="feature-row-name">
+              <h3>Backup &amp; restore lintas platform</h3>
+              <span class="platform-chip">Android &amp; Windows</span>
+            </div>
+            <p class="feature-row-desc">
+              Gunakan fitur ekspor dan impor berkas <span class="mono">.aniflix.txt</span> untuk memindahkan data antara AniFlix Android dan Windows. Saat dipulihkan, aplikasi menggabungkan riwayat tontonan, riwayat baca komik/novel, daftar Tonton Nanti, dan riwayat pencarian berdasarkan data terbaru tanpa menimpa koleksi yang sudah ada.
+            </p>
+          </li>
+
+          <li class="feature-row" id="unduhan">
+            <div class="feature-row-name">
+              <h3>Lokasi folder unduhan</h3>
+              <span class="platform-chip">Android &amp; Windows</span>
+            </div>
+            <p class="feature-row-desc">
+              Pada Android, video offline disimpan di <span class="mono">Penyimpanan Internal/Download/</span>. Pada Windows, lokasi bawaan mengarah ke <span class="mono">C:\Users\&lt;NamaPengguna&gt;\Downloads</span> atau folder khusus yang Anda tentukan melalui menu Pengaturan.
+            </p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container faq-layout">
+        <div class="section-head">
+          <h2>Pertanyaan umum (FAQ)</h2>
+          <p>Jawaban atas kendala utama yang muncul di dokumentasi dan Discord AniFlix.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Apakah AniFlix gratis dan bebas iklan?</summary>
+            <div class="faq-body">
+              <p>Ya. Kedua repositori bersifat non-komersial di bawah lisensi MIT, tanpa langganan, tanpa pelacakan data pengguna, dan tanpa iklan yang disisipkan dari dalam aplikasi.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Kenapa aplikasi gagal terhubung ke server?</summary>
+            <div class="faq-body">
+              <p>Ubah pengaturan DNS perangkat ke <span class="mono">8.8.8.8</span> atau <span class="mono">1.1.1.1</span> lalu coba muat ulang. Jika kendala masih muncul, periksa pembaruan OTA atau laporkan di <a href="https://discord.gg/sbTwxHb9NM" target="_blank" rel="noopener noreferrer">server Discord AniFlix</a>.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Di mana video yang sudah diunduh disimpan?</summary>
+            <div class="faq-body">
+              <p>Di Android, video tersimpan pada direktori <span class="mono">Penyimpanan Internal/Download/</span>. Di Windows, lokasi bawaan mengarah ke folder <span class="mono">Downloads</span> pengguna (<span class="mono">C:\Users\&lt;NamaPengguna&gt;\Downloads</span>) atau folder khusus yang dipilih di menu Pengaturan.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Apakah riwayat bisa dipindahkan antara Android dan Windows?</summary>
+            <div class="faq-body">
+              <p>Bisa. Ekspor file cadangan <span class="mono">.aniflix.txt</span> dari satu perangkat lalu pulihkan di perangkat lain. Proses restore menggabungkan riwayat tonton, riwayat baca, daftar Tonton Nanti, dan riwayat pencarian berdasarkan data terbaru tanpa menimpa data lama.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Pilih installer setup.exe atau portable.zip untuk Windows?</summary>
+            <div class="faq-body">
+              <p>Gunakan <span class="mono" id="faqWindowsSetupName">AniFlix-Windows-v0.1.5-setup.exe</span> (<span id="faqWindowsSetupSize">50,9 MB</span>) untuk instalasi biasa di Windows 10/11 64-bit. Jika ingin tanpa instalasi, unduh <span class="mono" id="faqWindowsZipName">AniFlix-Windows-v0.1.5-portable.zip</span> (<span id="faqWindowsZipSize">68,1 MB</span>), ekstrak seluruh isi arsip ke satu folder, lalu jalankan <span class="mono">aniflix.exe</span>. Berkas <span class="mono">SHA256SUMS.txt</span> tersedia di halaman <a id="faqWindowsReleaseLink" href="https://github.com/FightFarewellFearless/AniFlix-Windows/releases/latest" target="_blank" rel="noopener noreferrer">rilis terbaru</a> untuk verifikasi integritas file.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-disclaimer" id="disclaimer">
+      <div class="container disclaimer-grid">
+        <div class="disclaimer-head">
+          <h2>Pelepasan tanggung jawab hukum &amp; DMCA</h2>
+          <p class="disclaimer-tag">Non-komersial &middot; MIT License</p>
+        </div>
+
+        <div class="disclaimer-copy">
+          <p>
+            AniFlix dibuat untuk tujuan pendidikan, penelitian, dan pembelajaran pengembangan aplikasi lintas platform menggunakan React Native dan Flutter. Pengembang tidak menghosting, mengunggah, maupun menyimpan file video, gambar, atau teks apa pun di server sendiri. Seluruh konten diakses secara <em>client-side</em> melalui teknik <em>web scraping</em> dari situs publik pihak ketiga yang tidak berafiliasi dengan proyek ini.
+          </p>
+          <p>
+            Pengguna bertanggung jawab penuh atas kepatuhan hukum di wilayah masing-masing. Semua hak cipta, merek dagang, judul, karakter, dan poster adalah milik pemegang hak sahnya. Karena proyek ini tidak menyimpan konten, permintaan DMCA atas materi media perlu ditujukan kepada situs sumber asli; laporan terkait kode sumber dapat disampaikan kepada pengembang di repositori GitHub.
+          </p>
+          <p>
+            Perangkat lunak disediakan apa adanya (AS-IS) tanpa jaminan, mengingat fungsi pengambilan data bergantung pada struktur situs pihak ketiga yang dapat berubah sewaktu-waktu. Pengembang menyarankan pembaca dan penonton mendukung kreator melalui platform resmi berlisensi seperti Crunchyroll, Netflix, Muse Asia, dan Bilibili.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">AniFlix</p>
+        <p class="footer-copy">&copy; 2026 FightFarewellFearless (Pirles). Dirilis di bawah lisensi MIT.</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Tautan proyek">
+        <a href="../android/">Android</a>
+        <a href="../windows/">Windows</a>
+        <a href="../changelog/">Changelog</a>
+        <a href="./">Panduan</a>
+        <a href="https://github.com/FightFarewellFearless/AniFlix" target="_blank" rel="noopener noreferrer">Repo Android</a>
+        <a href="https://github.com/FightFarewellFearless/AniFlix-Windows" target="_blank" rel="noopener noreferrer">Repo Windows</a>
+        <a href="https://discord.gg/sbTwxHb9NM" target="_blank" rel="noopener noreferrer">Discord</a>
+        <a href="https://github.com/FightFarewellFearless/AniFlix/blob/master/LICENSE" target="_blank" rel="noopener noreferrer">Lisensi MIT</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+
+</html>

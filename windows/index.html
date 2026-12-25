@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Unduh AniFlix Windows (Installer setup.exe &amp; Portable)</title>
+  <meta name="description"
+    content="Unduh AniFlix Windows resmi (setup.exe atau portable.zip) berbasis Flutter dan libmpv. Dukungan Anime4K, NVIDIA RTX VSR, subtitle lokal, dan verifikasi SHA-256.">
+  <meta name="author" content="FightFarewellFearless (Pirles)">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#141414" id="themeColorMeta">
+
+  <link rel="canonical" href="https://fightfarewellfearless.github.io/aniflix-pages/windows/">
+  <link rel="alternate" hreflang="id" href="https://fightfarewellfearless.github.io/aniflix-pages/windows/">
+  <link rel="alternate" hreflang="x-default" href="https://fightfarewellfearless.github.io/aniflix-pages/windows/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:site_name" content="AniFlix">
+  <meta property="og:url" content="https://fightfarewellfearless.github.io/aniflix-pages/windows/">
+  <meta property="og:title" content="Unduh AniFlix Windows (Installer setup.exe &amp; Portable)">
+  <meta property="og:description"
+    content="Unduh AniFlix Windows resmi berbasis Flutter dan libmpv. Dilengkapi Anime4K, RTX VSR, pintasan keyboard, dan panduan verifikasi SHA-256.">
+  <meta property="og:image" content="https://fightfarewellfearless.github.io/aniflix-pages/logo.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:image:alt" content="Logo AniFlix dengan monogram AF berwarna amber di atas latar abu-abu gelap">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:url" content="https://fightfarewellfearless.github.io/aniflix-pages/windows/">
+  <meta name="twitter:title" content="Unduh AniFlix Windows (Installer setup.exe &amp; Portable)">
+  <meta name="twitter:description"
+    content="Unduh AniFlix Windows resmi (setup.exe &amp; portable.zip) dengan libmpv, Anime4K, dan NVIDIA RTX VSR.">
+  <meta name="twitter:image" content="https://fightfarewellfearless.github.io/aniflix-pages/logo.png">
+  <meta name="twitter:image:alt" content="Logo AniFlix">
+
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="192x192" href="../android-chrome-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+  <link rel="manifest" href="../site.webmanifest">
+
+  <link rel="dns-prefetch" href="https://api.github.com">
+  <link rel="dns-prefetch" href="https://raw.githubusercontent.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Set theme before first paint to avoid a flash of the wrong palette. -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('aniflix-theme');
+        var theme = saved === 'light' || saved === 'dark'
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        document.documentElement.setAttribute('data-theme', theme);
+        var meta = document.getElementById('themeColorMeta');
+        if (meta) {
+          meta.setAttribute('content', theme === 'light' ? '#FFFBFF' : '#141414');
+        }
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="../style.css">
+  <script src="../app.js" defer></script>
+
+  <script type="application/ld+json" id="structuredDataJsonLd">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://fightfarewellfearless.github.io/aniflix-pages/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Windows Desktop",
+            "item": "https://fightfarewellfearless.github.io/aniflix-pages/windows/"
+          }
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://fightfarewellfearless.github.io/aniflix-pages/windows/#webpage",
+        "url": "https://fightfarewellfearless.github.io/aniflix-pages/windows/",
+        "name": "Unduh AniFlix Windows (Installer setup.exe & Portable)",
+        "description": "Unduh AniFlix Windows resmi (setup.exe atau portable.zip) berbasis Flutter dan libmpv. Dukungan Anime4K, NVIDIA RTX VSR, subtitle lokal, dan verifikasi SHA-256.",
+        "inLanguage": "id",
+        "dateModified": "2026-12-25"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://fightfarewellfearless.github.io/aniflix-pages/windows/#app-windows",
+        "name": "AniFlix untuk Windows",
+        "alternateName": ["AniFlix Windows", "AniFlix Desktop"],
+        "softwareVersion": "v0.1.5",
+        "operatingSystem": "Windows 10 1809+ (64-bit), Windows 11",
+        "applicationCategory": "EntertainmentApplication",
+        "isAccessibleForFree": true,
+        "license": "https://opensource.org/licenses/MIT",
+        "datePublished": "2026-12-19",
+        "dateModified": "2026-12-24",
+        "image": "https://fightfarewellfearless.github.io/aniflix-pages/logo.png",
+        "url": "https://fightfarewellfearless.github.io/aniflix-pages/windows/",
+        "downloadUrl": "https://github.com/FightFarewellFearless/AniFlix-Windows/releases/latest",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "IDR"
+        },
+        "description": "Port desktop Windows berbasis Flutter (MIT License) dengan libmpv, subtitle eksternal, shader Anime4K, dan deteksi GPU NVIDIA RTX VSR.",
+        "author": {
+          "@type": "Person",
+          "name": "FightFarewellFearless (Pirles)",
+          "url": "https://github.com/FightFarewellFearless"
+        }
+      },
+      {
+        "@type": "HowTo",
+        "name": "Cara Memverifikasi Integritas Installer AniFlix Windows dengan SHA-256",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Unduh file installer dan SHA256SUMS.txt",
+            "text": "Unduh setup.exe (atau portable.zip) beserta SHA256SUMS.txt dari GitHub Releases resmi AniFlix-Windows."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Hitung hash SHA-256 di PowerShell",
+            "text": "Buka PowerShell di folder unduhan lalu jalankan perintah Get-FileHash pada file yang telah diunduh."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Cocokkan nilai hash",
+            "text": "Pastikan string hash yang muncul di PowerShell sama persis dengan nilai pada SHA256SUMS.txt sebelum menjalankan installer."
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#konten-utama">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../" aria-label="AniFlix, beranda">
+        <img src="../favicon-32x32.png" alt="" width="28" height="28" class="brand-mark">
+        <span class="brand-name">AniFlix</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navigasi utama">
+        <a href="../">Beranda</a>
+        <a href="../android/">Android</a>
+        <a href="./" aria-current="page">Windows</a>
+        <a href="../changelog/">Changelog</a>
+        <a href="../panduan/">Panduan</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Ganti ke mode terang" aria-pressed="false">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3M4.93 19.07l2.12-2.12M16.95 7.05l2.12-2.12"></path>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"></path>
+          </svg>
+          <span class="theme-label" id="themeLabel">Terang</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Buka menu navigasi">
+          <svg class="icon icon-menu" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18"></path>
+          </svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"></path>
+          </svg>
+          <span>Menu</span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Navigasi seluler" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="../">Beranda</a>
+        <a href="../android/">Android</a>
+        <a href="./" aria-current="page">Windows</a>
+        <a href="../changelog/">Changelog</a>
+        <a href="../panduan/">Panduan</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="konten-utama">
+    <nav class="breadcrumb container" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../">Beranda</a></li>
+        <li aria-current="page">Windows Desktop</li>
+      </ol>
+    </nav>
+
+    <section class="subpage-hero">
+      <div class="container subpage-hero-grid">
+        <div>
+          <h1>Unduh AniFlix Desktop untuk Windows 10 &amp; 11</h1>
+          <p class="hero-lead">
+            Port desktop berbasis Flutter dan <span class="mono">libmpv</span> dari repositori <span class="mono">AniFlix-Windows</span>. Rilis terbaru <span class="mono" id="heroWindowsVersion">v0.1.5</span> hadir sebagai installer <span class="mono">setup.exe</span> dan arsip <span class="mono">portable.zip</span> lengkap dengan checksum <span class="mono">SHA256SUMS.txt</span>.
+          </p>
+
+          <div class="hero-actions">
+            <a href="https://github.com/FightFarewellFearless/AniFlix-Windows/releases/latest" class="btn btn-primary" id="platformWindowsSetupBtn" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M3 4.5 11.2 3.4v7.9H3V4.5Zm9.5-1.3L21 2v9.3h-8.5V3.2ZM3 12.7h8.2v7.9L3 19.5v-6.8Zm9.5 0H21V22l-8.5-1.2v-8.1Z"></path>
+              </svg>
+              <span>Unduh setup.exe</span>
+            </a>
+            <a href="https://github.com/FightFarewellFearless/AniFlix-Windows/releases/latest" class="btn btn-secondary" id="windowsPortableBtn" target="_blank" rel="noopener noreferrer">
+              Unduh portable.zip
+            </a>
+          </div>
+
+          <p class="hero-meta">
+            <span id="heroSyncMeta">Tercatat dari repositori GitHub per <span class="mono">25 Des 2026</span>.</span>
+            <a href="https://github.com/FightFarewellFearless/AniFlix-Windows/releases/latest" id="windowsChecksumBtn" target="_blank" rel="noopener noreferrer">Unduh SHA256SUMS.txt</a>.
+          </p>
+        </div>
+
+        <aside class="subpage-side" aria-label="Status rilis Windows">
+          <div class="release-ledger">
+            <div class="ledger-head">
+              <span class="ledger-title">Status rilis Windows</span>
+              <button type="button" class="ledger-refresh" id="refreshStatusBtn">Periksa GitHub</button>
+            </div>
+
+            <dl class="ledger-list">
+              <div class="ledger-row">
+                <dt>Windows (Flutter)</dt>
+                <dd id="windowsStatusValue">
+                  <span class="mono">v0.1.5</span>
+                  <span class="status-note status-accent">Rilis 24 Des 2026</span>
+                </dd>
+              </div>
+            </dl>
+
+            <div class="ledger-feedback" id="releaseSyncState" role="status" aria-live="polite">
+              <span class="sync-text">Memeriksa rilis terbaru di GitHub...</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-bordered" id="paket">
+      <div class="container">
+        <div class="section-head">
+          <h2>Pilih installer setup.exe atau portable.zip</h2>
+          <p>Kedua paket berisi build 64-bit yang sama untuk Windows 10 versi 1809+ dan Windows 11. Versi saat ini: <span class="mono" id="platformWindowsVersion">v0.1.5</span>.</p>
+        </div>
+
+        <div class="platform-split">
+          <article class="platform-panel platform-windows">
+            <div class="platform-top">
+              <div class="platform-title-wrap">
+                <h3>Installer (<span class="mono">setup.exe</span>)</h3>
+              </div>
+              <span class="tag tag-upcoming">Disarankan</span>
+            </div>
+            <p class="platform-desc">
+              Cocok untuk penggunaan sehari-hari. Membuat pintasan menu Start serta menyediakan opsi asosiasi file komik lokal <span class="mono">.cbz</span> agar bisa langsung dibuka dengan klik ganda. Ukuran: <span class="mono" id="platformWindowsSetupSize">50,9 MB</span>.
+            </p>
+            <dl class="spec-list">
+              <div class="spec-row">
+                <dt>Versi rilis</dt>
+                <dd class="mono" id="platformWindowsSpecVersion">v0.1.5 (24 Des 2026)</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Prasyarat</dt>
+                <dd>Microsoft Edge WebView2 Runtime</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="platform-panel">
+            <div class="platform-top">
+              <div class="platform-title-wrap">
+                <h3>Portable (<span class="mono">.zip</span>)</h3>
+              </div>
+              <span class="tag tag-ready">Tanpa instalasi</span>
+            </div>
+            <p class="platform-desc">
+              Ekstrak seluruh isi arsip (<span class="mono" id="platformWindowsZipSize">68,1 MB</span>) ke satu folder lalu jalankan <span class="mono">aniflix.exe</span>. Praktis untuk dipakai di drive eksternal atau perangkat tanpa hak instalasi penuh.
+            </p>
+            <dl class="spec-list">
+              <div class="spec-row">
+                <dt>Sistem minimum</dt>
+                <dd>Windows 10 versi 1809 (64-bit) / Windows 11</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Halaman rilis</dt>
+                <dd><a href="https://github.com/FightFarewellFearless/AniFlix-Windows/releases/latest" class="inline-link" id="platformWindowsReleaseLink" target="_blank" rel="noopener noreferrer">Lihat rilis &amp; SHA-256</a></dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="verifikasi">
+      <div class="container">
+        <div class="section-head">
+          <h2>Verifikasi checksum SHA-256</h2>
+          <p>Pastikan berkas unduhan utuh dan sesuai dengan rilis resmi sebelum dijalankan.</p>
+        </div>
+
+        <ol class="steps-list">
+          <li class="step-item">
+            <div class="step-content">
+              <h3>Unduh file paket dan SHA256SUMS.txt</h3>
+              <p>Simpan <span class="mono">setup.exe</span> (atau <span class="mono">portable.zip</span>) bersama berkas <span class="mono">SHA256SUMS.txt</span> dari GitHub Releases resmi dalam satu folder.</p>
+            </div>
+          </li>
+          <li class="step-item">
+            <div class="step-content">
+              <h3>Jalankan Get-FileHash di PowerShell</h3>
+              <p>Buka PowerShell di folder unduhan, lalu jalankan perintah berikut:</p>
+              <pre class="code-block"><code id="windowsVerifyCmd">Get-FileHash .\AniFlix-Windows-v0.1.5-setup.exe -Algorithm SHA256</code></pre>
+            </div>
+          </li>
+          <li class="step-item">
+            <div class="step-content">
+              <h3>Bandingkan hasil hash</h3>
+              <p>Pastikan nilai kolom <span class="mono">Hash</span> sama persis (tanpa membedakan huruf besar/kecil) dengan baris nama file terkait di dalam <span class="mono">SHA256SUMS.txt</span>.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="fitur-windows">
+      <div class="container">
+        <div class="section-head">
+          <h2>Fitur desktop &amp; pintasan keyboard</h2>
+          <p>Dirancang khusus untuk kenyamanan layar lebar, mouse, keyboard, dan efisiensi SSD.</p>
+        </div>
+
+        <ul class="feature-rows">
+          <li class="feature-row">
+            <div class="feature-row-name">
+              <h3>Pemutar libmpv, Anime4K &amp; RTX VSR</h3>
+              <span class="platform-chip platform-chip-accent">Windows</span>
+            </div>
+            <p class="feature-row-desc">
+              Mendukung muat subtitle eksternal (<span class="mono">.srt</span>, <span class="mono">.vtt</span>, <span class="mono">.ass</span>) dengan penyesuaian jeda waktu, preset shader Anime4K bawaan, dan deteksi adaptor GPU DXGI untuk NVIDIA RTX Video Super Resolution (VSR).
+            </p>
+          </li>
+          <li class="feature-row">
+            <div class="feature-row-name">
+              <h3>Normalisasi audio &amp; boost 200%</h3>
+              <span class="platform-chip platform-chip-accent">Windows</span>
+            </div>
+            <p class="feature-row-desc">
+              Tiga mode audio (Normal, Normalisasi Film dengan <span class="mono">dynaudnorm</span> + downmix stereo, dan Mode Malam), volume boost perangkat lunak hingga 200%, serta mode eksklusif WASAPI untuk pilihan Mute Lain.
+            </p>
+          </li>
+          <li class="feature-row">
+            <div class="feature-row-name">
+              <h3>Unduhan batch, komik &amp; Windows SMTC</h3>
+              <span class="platform-chip platform-chip-accent">Windows</span>
+            </div>
+            <p class="feature-row-desc">
+              Antrean unduhan persisten (batas bersamaan 1 sampai 5 tugas) dengan unduh batch episode atau chapter menjadi <span class="mono">.cbz</span>, pembaca komik mode Vertikal/LTR/RTL, integrasi tombol media Windows (SMTC), mode database SQLite WAL yang hemat penulisan SSD, serta <em>backup/restore</em> <span class="mono">.aniflix.txt</span> yang kompatibel dengan Android.
+            </p>
+          </li>
+        </ul>
+
+        <div class="shortcut-table-wrap" style="margin-top: 2rem;">
+          <table class="shortcut-table">
+            <caption class="sr-only">Daftar pintasan keyboard pemutar video AniFlix Windows</caption>
+            <thead>
+              <tr>
+                <th scope="col">Tombol</th>
+                <th scope="col">Fungsi di pemutar video</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><kbd>S</kbd></td>
+                <td>Skip Intro (+85 detik)</td>
+              </tr>
+              <tr>
+                <td><kbd>A</kbd></td>
+                <td>Buka Pengaturan Audio &amp; Boost</td>
+              </tr>
+              <tr>
+                <td><kbd>C</kbd></td>
+                <td>Atur atau muat subtitle eksternal</td>
+              </tr>
+              <tr>
+                <td><kbd>U</kbd></td>
+                <td>Buka pengaturan Upscaling Video (Anime4K / RTX VSR)</td>
+              </tr>
+              <tr>
+                <td><kbd>P</kbd></td>
+                <td>Aktifkan Mini-Player / Always-on-Top</td>
+              </tr>
+              <tr>
+                <td><kbd>I</kbd></td>
+                <td>Tampilkan overlay info stream dan status audio</td>
+              </tr>
+              <tr>
+                <td><kbd>↑</kbd> / <kbd>↓</kbd></td>
+                <td>Naikkan atau turunkan volume (hingga 200%)</td>
+              </tr>
+              <tr>
+                <td><kbd>Esc</kbd></td>
+                <td>Tutup panel overlay atau keluar dari mode layar penuh</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="subpage-links-row">
+          <a href="../changelog/?platform=windows" class="text-link">Lihat changelog rilis Windows</a>
+          <a href="../panduan/" class="text-link">Panduan DNS, backup &amp; FAQ</a>
+          <a href="../android/" class="text-link">Lihat versi Android &amp; TV</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">AniFlix</p>
+        <p class="footer-copy">&copy; 2026 FightFarewellFearless (Pirles). Dirilis di bawah lisensi MIT.</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Tautan proyek">
+        <a href="../android/">Android</a>
+        <a href="./">Windows</a>
+        <a href="../changelog/">Changelog</a>
+        <a href="../panduan/">Panduan</a>
+        <a href="https://github.com/FightFarewellFearless/AniFlix" target="_blank" rel="noopener noreferrer">Repo Android</a>
+        <a href="https://github.com/FightFarewellFearless/AniFlix-Windows" target="_blank" rel="noopener noreferrer">Repo Windows</a>
+        <a href="https://discord.gg/sbTwxHb9NM" target="_blank" rel="noopener noreferrer">Discord</a>
+        <a href="https://github.com/FightFarewellFearless/AniFlix/blob/master/LICENSE" target="_blank" rel="noopener noreferrer">Lisensi MIT</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+
+</html>
