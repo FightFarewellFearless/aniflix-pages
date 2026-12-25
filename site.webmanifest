@@ -1,1 +1,23 @@
-{"name":"AniFlix","short_name":"AniFlix","icons":[{"src":"./android-chrome-192x192.png","sizes":"192x192","type":"image/png"},{"src":"./android-chrome-512x512.png","sizes":"512x512","type":"image/png"}],"theme_color":"#141414","background_color":"#141414","display":"standalone"}
+{
+  "id": "./",
+  "name": "AniFlix",
+  "short_name": "AniFlix",
+  "description": "Aplikasi open source MIT untuk anime, film, komik/CBZ, dan novel di Android, Android TV, dan Windows tanpa iklan.",
+  "lang": "id",
+  "start_url": "./",
+  "display": "standalone",
+  "theme_color": "#141414",
+  "background_color": "#141414",
+  "icons": [
+    {
+      "src": "./android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
